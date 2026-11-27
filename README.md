@@ -2,6 +2,10 @@
 
 # Better Steam Store
 
+You can install it directly from here:
+[Chrome Web Store](https://chromewebstore.google.com/detail/better-steam-store/mnjiihihfadhcobgokihhfoeckijkbad) ·
+[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/better-steam-store/)
+
 Browser extensions that make Steam store pages cleaner and their recommendations better. Install Better Steam Store
 to get everything, or only the parts you want as standalone extensions. They work in Chrome, Edge, Brave, Opera and
 other Chromium browsers, and in Firefox.
